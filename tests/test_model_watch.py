@@ -1993,7 +1993,11 @@ class IdentityTests(unittest.TestCase):
         self.assertEqual(watch.watched_entry(cfg, "opencode", policy_key), watch_entry)
 
     def test_real_baseline_recognises_all_three_watched_models(self):
-        with open(os.path.join(ROOT, "state.json"), encoding="utf-8") as fh:
+        # Pinned fixture, not the live state.json: state.json is rewritten by
+        # every scheduled run, so asserting on it makes an upstream change to
+        # the OpenCode prose fail this suite before watch.py can report it.
+        with open(os.path.join(ROOT, "tests", "fixtures", "state_2026-11-17.json"),
+                  encoding="utf-8") as fh:
             baseline = json.load(fh)
         cfg = watch.load_config(os.path.join(ROOT, "config.json"))
         free = baseline["free"]["opencode"]
@@ -2013,6 +2017,20 @@ class IdentityTests(unittest.TestCase):
         for key in documented:
             self.assertEqual(bool(watch.watched_entry(cfg, "opencode", key)),
                              watch.normalise(key) in {watch.normalise(m) for m in WATCH_MODELS})
+
+    def test_suite_never_asserts_on_the_mutable_baseline(self):
+        """state.json is rewritten by every scheduled run.
+
+        Asserting on it made an upstream prose change fail the suite before
+        watch.py could report it, which silently froze the watcher (2026-11-18
+        to 2026-12-04). Fixtures must be pinned copies instead.
+        """
+        with open(os.path.join(ROOT, "tests", "test_model_watch.py"), encoding="utf-8") as fh:
+            source = fh.read()
+        live_baseline = "ROOT, %s" % '"state.json"'
+        self.assertNotIn(live_baseline, source)
+        self.assertTrue(os.path.exists(
+            os.path.join(ROOT, "tests", "fixtures", "state_2026-11-17.json")))
 
 
 # ------------------------------------------------------------------ provider authority
