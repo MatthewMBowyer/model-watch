@@ -1,6 +1,6 @@
 {
  "docs": {
-  "https://opencode.ai/v2/docs/console/models/": "6a6cf0aa5dd479e5"
+  "https://opencode.ai/v2/docs/console/models/": "1c9cf576fe30760c"
  },
  "free": {
   "opencode": [
@@ -58,6 +58,7 @@
    "step-5-preview-free",
    "subq-savant-1.4-free",
    "tidepool-alpha-free",
+   "tinsel-alpha-free",
    "trinity-large-preview-free",
    "x-preview-f-free"
   ]
@@ -107,6 +108,10 @@
    "tidepool-alpha-free": {
     "class": "trains-or-logs",
     "text": "Tidepool Alpha Free is a stealth model that\u2019s free on OpenCode for a limited time. The team is using this time to collect feedback and improve the model."
+   },
+   "tinsel-alpha-free": {
+    "class": "trains-or-logs",
+    "text": "Tinsel Alpha Free is a stealth model that\u2019s free on OpenCode for a limited time. The team is using this time to collect feedback and improve the model. It\u2019s only available in certain regions."
    }
   }
  }
