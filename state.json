@@ -1,6 +1,6 @@
 {
  "docs": {
-  "https://opencode.ai/v2/docs/console/models/": "e693b8088a4a8220"
+  "https://opencode.ai/v2/docs/console/models/": "dd097ef0c1abfc7e"
  },
  "free": {
   "opencode": [
@@ -13,6 +13,7 @@
    "exo-free",
    "fledge-alpha-free",
    "flint-40b-free",
+   "flint-v1.1-free",
    "glm-4.7-free",
    "glm-5-free",
    "glm-5.3-flash-free",
@@ -73,10 +74,6 @@
    "deepseek-v4-1-flash-free": {
     "class": "zero-retention",
     "text": "DeepSeek V4.1 Flash Free is free on OpenCode for a limited time. Its provider follows a zero-retention policy and does not use your data for model training."
-   },
-   "flint-40b-free": {
-    "class": "trains-or-logs",
-    "text": "Flint 40B Free is free on OpenCode for a limited time. The team is using this time to collect feedback and improve the model."
    },
    "iceman-free": {
     "class": "trains-or-logs",
