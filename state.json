@@ -1,6 +1,6 @@
 {
  "docs": {
-  "https://opencode.ai/v2/docs/console/models/": "db3842e4727eab82"
+  "https://opencode.ai/v2/docs/console/models/": "634341612d175645"
  },
  "free": {
   "opencode": [
@@ -71,9 +71,9 @@
     "class": "trains-or-logs",
     "text": "Big Pickle is a stealth model that\u2019s free on OpenCode for a limited time. The team is using this time to collect feedback and improve the model."
    },
-   "deepseek-v4-1-flash-free": {
+   "deepseek-v4-1-flash-1214-free": {
     "class": "zero-retention",
-    "text": "DeepSeek V4.1 Flash Free is free on OpenCode for a limited time. Its provider follows a zero-retention policy and does not use your data for model training."
+    "text": "DeepSeek V4.1 Flash 1214 Free is free on OpenCode for a limited time. Its provider follows a zero-retention policy and does not use your data for model training."
    },
    "iceman-free": {
     "class": "trains-or-logs",
@@ -89,7 +89,7 @@
    },
    "muse-ember-1-1-free": {
     "class": "unstated",
-    "text": "Muse Ember 1.1 Free is free on OpenCode for a limited time. It\u2019s only available in certain regions and has its own daily request limit."
+    "text": "Muse Ember 1.1 Free is free on OpenCode for a limited time. It\u2019s only available in certain regions."
    },
    "nemotron-3-5-lightning-free": {
     "class": "trains-or-logs",
