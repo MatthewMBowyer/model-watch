@@ -1,6 +1,6 @@
 {
  "docs": {
-  "https://opencode.ai/v2/docs/console/models/": "49fb761226d326e8"
+  "https://opencode.ai/v2/docs/console/models/": "0879bc448084e340"
  },
  "free": {
   "opencode": [
@@ -74,10 +74,6 @@
    "deepseek-v4-1-flash-1214-free": {
     "class": "zero-retention",
     "text": "DeepSeek V4.1 Flash 1214 Free is free on OpenCode for a limited time. Its provider follows a zero-retention policy and does not use your data for model training."
-   },
-   "hy4": {
-    "class": "zero-retention",
-    "text": "Hy4 flash Free is free on OpenCode for a limited time. Its provider follows a zero-retention policy and does not use your data for model training."
    },
    "iceman-free": {
     "class": "trains-or-logs",
